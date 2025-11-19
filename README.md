@@ -14,10 +14,10 @@ Below, you will find instructions on how to set up and work on your own copy of 
 
 ## 📚 Course Materials Index
 
-### Week 0 - Basics of Python for Data Science
+## Week 0 - Basics of Python for Data Science
 - [Lecture Notes](https://github.com/abrown9008/STAT-7220-Applied-Experimental-Design/blob/main/Python%20for%20Data%20Science/Introduction%20to%20Python%20for%20Data%20Science.ipynb)
 
-### Week 1 - Introduction to Experimental Design
+## Week 1 - Introduction to Experimental Design
 - [Lecture Notes](https://github.com/abrown9008/STAT-7220-Applied-Experimental-Design/blob/main/Introduction%20to%20Experimental%20Design/Intro%20to%20Experimental%20Design.ipynb)
 
 ## Week 2 - Completely Randomized Design (CRD)
@@ -44,16 +44,14 @@ Below, you will find instructions on how to set up and work on your own copy of 
 - [Lecture Notes](https://github.com/abrown9008/STAT-7220-Applied-Experimental-Design/blob/main/Fractional%20Factorial%20Design/2-2-Factorial-Designs.ipynb)
 
 ## Week 10 - $2^3$ Factorial Designs
-- [Lecture Notes]
+- [Lecture Notes](https://github.com/abrown9008/STAT-7220-Applied-Experimental-Design/blob/main/Fractional%20Factorial%20Design/2-3-Factorial-Designs.ipynb)
 
-## Week 11 - $2^k$ Factorial Designs
-- [Lecture Notes]
+## Week 11 & 12 - Two-Level Fractional Factorial Designs
+- [Lecture Notes](https://github.com/abrown9008/STAT-7220-Applied-Experimental-Design/blob/main/Fractional%20Factorial%20Design/One-Half-Fractional-Factorial-Designs.ipynb)
+- [Example](https://github.com/abrown9008/STAT-7220-Applied-Experimental-Design/blob/main/Fractional%20Factorial%20Design/One-Half-Fractional-Factorial-Design-Example.ipynb)
 
-## Week 12 & 13 - Two-Level Fractional Factorial Designs
-- [Lecture Notes]
+## Week 13 - Experiments with Random Effects
+- [Lecture Notes](https://github.com/abrown9008/STAT-7220-Applied-Experimental-Design/blob/main/Experiments%20with%20Random%20Factors/Experiments%20with%20Random%20and%20Mixed%20Factors.ipynb)
 
-## Week 14 - Experiments with Random Effects
-- [Lecture Notes]
-
-## Week 15 - Nested and Split-Plot Designs
-- [Lecture Notes]
+## Week 14 & 15 - Nested and Split-Plot Designs
+- [Nested Designs Lecture Notes](https://github.com/abrown9008/STAT-7220-Applied-Experimental-Design/blob/main/Nested%20and%20Split%20Plot%20Designs/Nested-Designs.ipynb)
